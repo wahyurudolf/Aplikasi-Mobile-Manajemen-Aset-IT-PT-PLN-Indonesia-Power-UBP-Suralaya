@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "708752460759",
+    "project_id": "it-asset-suralaya",
+    "storage_bucket": "it-asset-suralaya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708752460759:android:b70bd36a64408773389992",
+        "android_client_info": {
+          "package_name": "com.suralaya.assetmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM3Jy0eMLqe6Cn_oKQkg49ziY7nxWKNfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
