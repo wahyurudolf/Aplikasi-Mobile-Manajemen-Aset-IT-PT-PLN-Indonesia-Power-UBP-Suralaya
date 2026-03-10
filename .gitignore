@@ -39,3 +39,17 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Environment Variables 
+.env
+
+# Firebase Config 
+google-services.json
+GoogleService-Info.plist
+firebase-debug.log
+firebase-debug.err
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
